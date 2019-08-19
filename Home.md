@@ -9,9 +9,9 @@
 - (void)gatewayListChanged:(BOOL)add gateway:(TJGatewayModel *)gateway gatewayList:(NSArray<TJGatewayModel *> *)gatewayList;
 ```
 **参数**
-|   参数名   |  描述   |
+|参数名|描述|
 | --- | --- |
-| add | ture | : 添加了新网关 false : 删除了网关
+| add | ture | : 添加了新网关 false : 删除了网关|
 | gateway | 网关 |
 | gatewayList | 网关列表 |
 
