@@ -8,7 +8,7 @@
 ```
 - (void)gatewayListChanged:(BOOL)add gateway:(TJGatewayModel *)gateway gatewayList:(NSArray<TJGatewayModel *> *)gatewayList;
 ```
-
+ 
 **参数**
 
 
@@ -29,6 +29,7 @@
 - (void)currentGateWayChanged:(TJGatewayModel *)currentGateway 
 			      originalGateway:(TJGatewayModel *)originalGateway;
 ```
+
 **参数**
 
 |   参数名   |  描述   |
@@ -74,7 +75,7 @@
 网关信息更新
 
 **函数声明**
-``````
+```
 - (void)gatewayInfoDidUpdate:(TJGatewayModel *)gateway;
 ```
 **参数**
