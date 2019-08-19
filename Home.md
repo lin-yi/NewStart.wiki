@@ -11,6 +11,7 @@
 
 **参数**
 
+
 |参数名|描述|
 | --- | --- |
 | add | ture | : 添加了新网关 false : 删除了网关|
@@ -29,6 +30,7 @@
 			      originalGateway:(TJGatewayModel *)originalGateway;
 ```
 **参数**
+
 |   参数名   |  描述   |
 | --- | --- |
 | currentGateway | 当前网关 |
@@ -45,6 +47,7 @@
 - (void)addGatewayResultNotify:(TJAddGatewayResult)result;
 ```
 **参数**
+
 |   参数名   |  描述   |
 | --- | --- |
 | result | 添加网关结果 |
@@ -60,6 +63,7 @@
 - (void)gatewayOnlineStateChanges:(NSArray<TJGatewayModel *> *)changes;
 ```
 **参数**
+
 |   参数名   |  描述   |
 | --- | --- |
 | changes | 在线状态发生改变的网关 |
@@ -74,6 +78,7 @@
 - (void)gatewayInfoDidUpdate:(TJGatewayModel *)gateway;
 ```
 **参数**
+
 |   参数名   |  描述   |
 | --- | --- |
 | gateway | 网关 |
@@ -127,6 +132,7 @@
 ```
 
 **参数**
+
 ---
 **函数**
 
@@ -138,6 +144,7 @@
 ```
 
 **参数**
+
 ---
 **函数**
 
@@ -149,6 +156,7 @@
 ```
 
 **参数**
+
 ---
 **函数**
 
@@ -159,6 +167,7 @@
 - (TJGatewayModel * __nullable)getGatewayById:(NSString *)gatewayId;
 ```
 **参数**
+
 |   参数名   |  描述   |
 | --- | --- |
 | gatewayId | 网关id |
@@ -174,6 +183,7 @@
 - (void)setCurrentGateway:(NSString *)gatewayId complete:(void(^ __nullable)(void))complete;
 ```
 **参数**
+
 |   参数名   |  描述   |
 | --- | --- |
 | gatewayId | 网关id |
@@ -191,6 +201,7 @@
 completeWithError:(void(^ __nullable)(NSError * error))complete;
 ```
 **参数**
+
 |   参数名   |  描述   |
 | --- | --- |
 | gatewayId | 网关id |
@@ -209,6 +220,7 @@ completeWithError:(void(^ __nullable)(NSError * error))complete;
       completeWithError:(void(^ __nullable)(NSError * error))complete;
 ```
 **参数**
+
 |   参数名   |  描述   |
 | --- | --- |
 | gatewayId | 网关id |
@@ -228,6 +240,7 @@ completeWithError:(void(^ __nullable)(NSError * error))complete;
                    failure:(void(^ __nullable)(NSError * error))failure;
 ```
 **参数**
+
 |   参数名   |  描述   |
 | --- | --- |
 | success | 成功回调 |
@@ -246,6 +259,7 @@ completeWithError:(void(^ __nullable)(NSError * error))complete;
                     failure:(void(^ __nullable)(NSError * error))failure;
 ```
 **参数**
+
 |   参数名   |  描述   |
 | --- | --- |
 | success | 成功回调 |
@@ -266,6 +280,7 @@ completeWithError:(void(^ __nullable)(NSError * error))complete;
 						                     failure:(void(^ __nullable)(NSError * error))failure;
 ```
 **参数**
+
 |   参数名   |  描述   |
 | --- | --- |
 | gatewayId | 网关id
@@ -286,6 +301,7 @@ completeWithError:(void(^ __nullable)(NSError * error))complete;
                			   failure:(void(^ __nullable)(NSError * error))failure;
 ```
 **参数**
+
 |   参数名   |  描述   |
 | --- | --- |
 | name | 网关新名称
@@ -308,6 +324,7 @@ completeWithError:(void(^ __nullable)(NSError * error))complete;
                      failure:(void(^ __nullable)(NSError * error))failure;
 ```
 **参数**
+
 |   参数名   |  描述   |
 | --- | --- |
 | newPassword | 新网关密码
@@ -329,6 +346,7 @@ completeWithError:(void(^ __nullable)(NSError * error))complete;
              failure:(void(^ __nullable)(NSError * error))failure;
 ```
 **参数**
+
 |   参数名   |  描述   |
 | --- | --- |
 | password | 网关密码
@@ -349,6 +367,7 @@ completeWithError:(void(^ __nullable)(NSError * error))complete;
                     failure:(void(^ __nullable)(NSError * error))failure;
 ```
 **参数**
+
 |   参数名   |  描述   |
 | --- | --- |
 | password | 网关密码
@@ -369,6 +388,7 @@ APP备份网关数据文件
              failure:(void(^ __nullable)(NSError * error))failure;
 ```
 **参数**
+
 |   参数名   |  描述   |
 | --- | --- |
 | password | 网关密码 |
@@ -389,6 +409,7 @@ APP备份网关数据文件
                     failure:(void(^ __nullable)(NSError * error))failure;
 ```
 **参数**
+
 |   参数名   |  描述   |
 | --- | --- |
 | password | 网关密码|
@@ -408,6 +429,7 @@ APP备份网关数据文件
               failure:(void(^ __nullable)(NSError * error))failure;
 ```
 **参数**
+
 |   参数名   |  描述   |
 | --- | --- |
 | success | 成功回调 |
@@ -426,10 +448,10 @@ APP备份网关数据文件
                   failure:(void(^ __nullable)(NSError * error))failure;
 ```
 **参数**
+
 |   参数名   |  描述   |
 | --- | --- |
 | cityCode | 城市代码 |
 | zoneCode | 时区代码 |
 | success | 成功回调 |
 | failure | 失败回调 |
-
